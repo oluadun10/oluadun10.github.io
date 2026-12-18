@@ -4,7 +4,7 @@ Senior Business Systems Analyst portfolio — healthcare IT, revenue cycle, and 
 
 # Hi, I'm Olu Adun 👋
 
-**Senior Business Systems Analyst · Healthcare IT & Revenue Cycle · Insurance & Regulated Platforms**
+**Senior Business Systems Analyst · Healthcare IT & Revenue Cycle ·  Fintech · Insurance & Regulated Platforms**
 *PMI-PBA · CSM · Lean Six Sigma Green Belt · Tableau Desktop Specialist*
 
 ---
@@ -93,10 +93,10 @@ Real deliverables from real work, sanitized.
 
 ## Background
 
-**Senior Business Systems Analyst · Ochsner Health** *(May 2022 – Present)*
+**Senior Business Systems Analyst · Ochsner Health** *(May 2023 – Present)*
 Discovery, elicitation, and requirements across an enterprise clinical and revenue cycle platform spanning eight integrated downstream systems. Owns a 150+ item backlog and maintains end-to-end traceability from business need through UAT and acceptance. Led requirements and delivery for an intelligent document processing rollout delivering **$3M+ in annual operational savings** and a **28% reduction in prior authorization processing time**. Facilitates ceremonies for a team of 13 across engineering, QA, clinical operations, and compliance, improving on-time delivery **18% quarter over quarter**, and mentors 2 junior analysts.
 
-**Business Analyst · State Farm** *(Feb 2019 – Apr 2022)*
+**Business Analyst · State Farm** *(Feb 2019 – Apr 2023)*
 Led SAFe Agile transformation for a **52-person department**, improving time-to-market **28%** and delivering **$1M+ in SQL-driven cost savings**. Requirements across 5+ concurrent workstreams on the platform powering core policy administration and claims applications for a Fortune 50 insurer, in a SOX-governed environment. Gap analysis findings adopted by two departments reduced operational overhead roughly 15%; ServiceNow ticket resolution time reduced 35%. Authored the BA documentation standards later adopted department-wide.
 
 **Education:** M.S. Industrial & Systems Engineering, Louisiana State University (Minor: Information Systems & Decision Science) · B.S. Civil Engineering, University of Ibadan
@@ -105,6 +105,6 @@ Led SAFe Agile transformation for a **52-person department**, improving time-to-
 
 ## Let's connect
 
-📧 [oluadun10@gmail.com](mailto:oluadun10@gmail.com) · 💼 [LinkedIn](https://linkedin.com/in/oluadun) · 🌐 [Portfolio Site](https://oluadun10.github.io/)
+📧 [oluadun10@gmail.com](mailto:oluadun10@gmail.com) · 💼 [LinkedIn](https://linkedin.com/in/oadun) · 🌐 [Portfolio Site](https://oluadun10.github.io/)
 
 *Open to full-time Senior Business Analyst and Business Systems Analyst roles across healthcare IT, insurance, government, and regulated financial services — remote preferred.*
