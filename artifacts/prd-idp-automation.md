@@ -3,7 +3,7 @@
 # Case Study: Intelligent Document Processing for Prior Authorization
 
 **Company:** Ochsner Health  
-**Role:** Senior Product Manager  
+**Role:** Business Analyst  
 **Timeline:** Q3 2022 – Q2 2023  
 **Type:** AI/ML Product · Clinical Operations · 0→1 Feature Expansion
 
@@ -22,7 +22,7 @@ Prior authorization is one of the most friction-heavy processes in healthcare. C
 
 ## My Role
 
-I owned this product end-to-end — from initial discovery through deployment and post-launch iteration.
+I co-led this product end-to-end — from initial discovery through deployment and post-launch iteration.
 
 **Discovery & Scoping**
 - Facilitated 12+ stakeholder workshops with clinical operations, revenue cycle, IT, and compliance teams
