@@ -103,6 +103,6 @@ Requirements across 5+ concurrent workstreams on the platform powering core poli
 
 ## Let's connect
 
-📧 [oluadun10@gmail.com](mailto:oluadun10@gmail.com) · 💼 [LinkedIn](https://linkedin.com/in/oadun) · 🌐 [Portfolio Site](https://oadun.github.io/)
+📧 [oluadun10@gmail.com](mailto:oluadun10@gmail.com) · 💼 [LinkedIn](https://linkedin.com/in/oadun) · 🌐 [Portfolio Site](https://oluadun10.github.io/)
 
 *Open to full-time Senior Business Analyst and Business Systems Analyst roles across healthcare IT, insurance, government, and regulated financial services — remote preferred.*
