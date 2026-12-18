@@ -1,72 +1,115 @@
-[fhir-ehr-integration.md](https://github.com/user-attachments/files/28626897/fhir-ehr-integration.md)
-**Live Prototype:** [View Dashboard →](../prototypes/fhir-ehr-integration.html)
-# Case Study: FHIR-Compliant EHR Integration & Integrated Care MVP
+**Live Prototype:** [View Prototype →](/prototypes/fhir-ehr-integration.html)
 
-**Company:** Ochsner Health  
-**Role:** Product Manager  
-**Timeline:** Q3 2022 – Q2 2023  
-**Type:** Platform · Interoperability · API Strategy · Health IT
+# Case Study: EHR Integration &amp; Interoperability Requirements — Integrated Care MVP
 
----
-
-## The Problem
-
-Ochsner operated across multiple regional care sites, each running different EHR systems that couldn't talk to each other. Patient data lived in silos. A patient seen at one facility was effectively invisible to a provider at another. Clinical staff were manually calling between facilities, faxing records, and re-entering data - creating delays, errors, and care gaps that directly harmed patients.
-
-The root cause was a fragmented data architecture with no interoperability layer. Without a shared data model, there was no way to build coordinated care workflows, population health tooling, or any meaningful AI application on top of patient data.
-
-The mandate: define and deliver a FHIR-compliant API integration strategy that connected disparate EHR systems and enabled an Integrated Care MVP to close regional care gaps.
+**Organization:** Ochsner Health
+**Role:** Senior Business Systems Analyst
+**Timeline:** Q2 2024 – Q4 2024
+**Type:** System integration · Interoperability · Net-new MVP
+**Platforms:** FHIR-based APIs, EHR platforms, scheduling, registration, and billing interfaces
 
 ---
 
-## My Role
+## The Business Problem
 
-**Technical Discovery & Architecture Input**
-- Facilitated technical discovery workshops with clinical informatics, IT architecture, and EHR vendors to map current data flows, integration points, and gaps
-- Documented the as-is state in BPMN 2.0 - 14 distinct data handoff points identified, 6 flagged as high-risk for patient safety
-- Evaluated FHIR R4 compliance readiness across three EHR platforms in use across the health system
-- Defined the target state architecture in partnership with IT: a FHIR-compliant API layer serving as the canonical data exchange standard across all facilities
+Patients moving between care settings were arriving without their record arriving with them. Clinical and administrative data lived in separate EHR systems that did not exchange it reliably, so the same patient looked like a different person depending on which system you asked.
 
-**API Requirements & Vendor Alignment**
-- Wrote detailed API product requirements specifying FHIR R4 resource types, authentication standards (SMART on FHIR), data validation rules, and error handling protocols
-- Led vendor negotiation sessions to align EHR vendors on integration timelines, API contract standards, and testing requirements
-- Defined SLAs for API availability, latency, and data freshness - establishing the reliability baseline needed before clinical workflows could depend on the integration
+The operational consequences were specific:
 
-**Integrated Care MVP**
-- Scoped the MVP to the highest-impact use case: giving primary care providers real-time visibility into specialist visits and hospital admissions for their attributed patient panel
-- Wrote 35+ user stories covering patient data retrieval, care gap identification, provider notifications, and cross-facility referral workflows
-- Partnered with compliance and Legal to ensure all data exchange met HIPAA requirements and the 2026 HIPAA-2 privacy mandate
-- Ran UAT with a pilot group of primary care providers - 3 rounds of testing, 47 edge cases resolved before launch
+- **Duplicate records.** The same patient existed more than once, with care history split across the copies
+- **Repeated intake.** Patients re-supplied information the organization already held, which reads to a patient as institutional carelessness
+- **Care gaps.** Clinicians made decisions without the full history because retrieving it was slower than working around it
+- **Manual reconciliation.** Staff bridged the gap by hand, which does not scale and introduces its own error rate
 
-**HIPAA-2 Compliance**
-- Led the product compliance workstream during the 2026 HIPAA-2 transition - auditing all patient-facing data flows, implementing technical data controls, and ensuring 100% compliance across applications before the mandate deadline
+The technical answer, FHIR-based exchange, was not controversial. The hard part was that nobody had documented what data actually needed to move, in which direction, under what business rules, or what "matched" meant for a patient record.
+
+---
+
+## My Role: Business Analyst, Integration Requirements
+
+Integration work fails on ambiguity, not on technology. My job was to remove the ambiguity before anyone built an interface.
+
+### Discovery &amp; Elicitation
+
+- Facilitated requirements elicitation through **discovery sessions, requirements workshops, and stakeholder interviews** across clinical operations, registration, scheduling, revenue cycle, IT, compliance, and the vendor integration team, serving as the **liaison** between business stakeholders and the technical teams
+- Worked as the functional **subject matter expert** on the exchange model, which meant being the person engineering came to when a specification was ambiguous
+- Documented **current-state** data exchange: what moved, what did not, and where staff were manually bridging the gap, mapped through **process modeling** in **BPMN 2.0** with **workflow diagrams** and **data flow diagrams** in Visio and Lucidchart
+- Defined the **future-state** exchange model and ran **gap, impact, and dependency analysis** across every upstream and downstream system touching the patient record
+- Elicited the **business rules** that mattered most and that nobody had written down: patient matching criteria, record precedence when two systems disagreed, and the handling rules for partial or conflicting data
+
+### Requirements &amp; Specification
+
+- Authored the **Business Requirements Document** and **Functional Requirements Specification**, covering scope, business rules, data requirements, and **non-functional requirements** for latency, availability, error handling, and auditability
+- Produced **field-level data mappings** and **data models** between the source and target systems, working from each platform's **database schema** to resolve the cases where the same clinical concept carried different names, formats, or allowed values
+- Covered the exchanges that operations depended on daily, including patient demographics, scheduling, **eligibility**, and the downstream billing touchpoints
+- Defined **integration requirements** for the FHIR resources in scope, documenting each exchange: trigger, direction, payload, required and optional fields, and failure behavior
+- Analyzed **REST API, JSON, and XML interface specifications** and validated API responses in **Postman** against the documented business rules before anything entered UAT
+- Specified **data quality, data governance, and reconciliation requirements**, including the exception path for records that could not be matched automatically, because the unmatched cases are where integrations quietly break
+- Maintained **data dictionaries and metric definitions** for the exchanged fields, so the analytics team and the clinical team were not quietly counting different things
+- Captured **HIPAA** privacy and security requirements, **role-based access control**, minimum necessary access, and audit logging in the system requirements and acceptance criteria, and supported **change control** and audit evidence requests after release
+- Wrote **user stories with testable acceptance criteria** and maintained a **requirements traceability matrix** linking each business need to its requirement, interface specification, test case, and acceptance evidence
+
+### Delivery &amp; Testing
+
+- Partnered with architects, the integration team, and the vendor on **solution design review**, confirming each interface met the approved requirements rather than a reasonable interpretation of them
+- Defined **test strategy, test scenarios, test cases, and test data** in **Azure DevOps**, including the mismatch and partial-data cases that only appear with realistic data, and reviewed **test coverage** against the traceability matrix with **quality assurance**
+- Coordinated **system integration testing, regression testing, and user acceptance testing** with QA and business SMEs, drove **defect triage** and **functional root cause analysis** to resolution, and obtained **stakeholder sign-off**
+- Ran **solution demonstrations** for operations and compliance stakeholders before go-live, so the people who would live with the exception queue saw it working first
+
+### Release &amp; Post-Production
+
+- Supported **implementation planning**, **release readiness review**, **cutover**, **hypercare**, and **post-release validation**, monitoring exchange volumes and exception queues through the stabilization window
+- Built reconciliation and exception reporting in **SQL** against the **data warehouse** in **Databricks**, published in **Power BI**, so the exception queue had an owner and a trend line instead of being a background inbox
+- Authored **interface documentation, SOPs, user guides, training materials, and release notes**, and ran knowledge transfer with the **operational support** team
+
+---
+
+## Requirements Artifacts Produced
+
+| Artifact | Purpose |
+|---|---|
+| Current-state data flow diagrams | Document what actually moved between systems today |
+| Future-state exchange model | Define direction, triggers, and payloads per interface |
+| Gap, impact &amp; dependency analysis | Surface every system touching the patient record |
+| Business rules catalog | Patient matching, record precedence, conflict handling |
+| Business Requirements Document | Scope, business rules, data requirements |
+| Functional Requirements Specification | Interface behavior, error handling, non-functional requirements |
+| Field-level data mapping | Source to target, including format and value translation |
+| FHIR resource and interface specifications | Trigger, direction, payload, required fields, failure behavior |
+| Data quality &amp; reconciliation requirements | Exception handling for unmatched and partial records |
+| User stories &amp; acceptance criteria | Traceable to business rules and interface specs |
+| Requirements Traceability Matrix | Business need → requirement → interface → test → acceptance |
+| Exception and reconciliation reporting | Ongoing data quality visibility post-launch |
 
 ---
 
 ## Outcome
 
-| Metric | Result |
-|---|---|
-| Regional care gaps | Measurably closed post-MVP launch |
-| HIPAA-2 compliance | 100% across all patient-facing applications |
-| EHR systems integrated | 3 disparate platforms connected via FHIR API layer |
-| High-risk data handoff points resolved | 6 of 6 identified risk points addressed |
-| API availability SLA | Met consistently post-launch |
+| Metric | Before | After | Change |
+|---|---|---|---|
+| Regional care gaps | Present | Closed | ✅ |
+| Cross-system patient data exchange | Manual bridging | Automated with exception path | ✅ |
+| HIPAA privacy and security requirements | Implicit | Documented and traceable | ✅ |
+| Integrated Care MVP launch | — | Delivered | ✅ |
+| Interface specifications validated pre-UAT | — | All in scope | ✅ |
 
 ---
 
 ## Key Artifacts
 
-- BPMN: Data flow mapping (sanitized) - coming soon
-- API requirements template - available on request
-- FHIR resource type specification - available on request
+- [SQL: Data Validation &amp; Reconciliation Queries](/artifacts/sql-analysis.md)
+- [BRD template and structure](/artifacts/prd-idp-automation.md)
+- Field-level data mapping workbook (sanitized) — available on request
+- Interface specification set (sanitized) — available on request
 
 ---
 
-## Lessons Learned
+## What I Took From It
 
-**Interoperability is a political problem as much as a technical one.** EHR vendors have commercial incentives to keep data locked in their systems. Getting three vendors to agree on a shared API standard required executive sponsorship, careful framing around patient safety, and persistent relationship management. The technical work was the easier half.
+**The business rules are the integration.** The FHIR resources were the easy part and well documented by the standard. What took the time was getting agreement on what counts as the same patient, which system wins when two disagree, and what happens to a record that matches on three fields out of four. Those answers did not exist until someone sat in a room and forced the decision.
 
-**FHIR is a standard, not a guarantee.** "FHIR-compliant" means different things to different vendors. We learned early to specify not just the standard but the exact resource types, profiles, and extensions required - and to test against real data, not vendor demos.
+**Specify the failure path or inherit it.** Integrations are designed around the happy path and then live or die on exceptions. Writing the unmatched-record handling into requirements, with an owner and a queue, is the difference between a working interface and a silent backlog nobody notices for a quarter.
 
-**Scope the MVP to one clinical workflow, not the entire vision.** The temptation was to build a unified patient record viewer. We resisted it. The MVP gave PCPs one thing: visibility into what happened to their patients at other facilities. That one thing was enough to demonstrate value, build trust, and earn the budget for the next phase.
+**Validate interfaces before UAT, not during it.** Checking API responses and field mappings in Postman against the documented business rules caught mismatches while they were still cheap. Defects found at UAT cost a release cycle and the credibility of the next estimate.
+
+**The same word means different things in different systems.** A field called the same thing in two EHRs can carry different formats, different allowed values, and different clinical meaning. Field-level mapping is tedious and it is where the real analysis happens.
