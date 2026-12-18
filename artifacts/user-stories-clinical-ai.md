@@ -2,7 +2,7 @@
 # User Stories: Clinical AI Assistant Platform
 
 **Product:** Clinical AI Assistant  
-**Author:** Olu Adun, AI PM  
+**Author:** Olu Adun, AI BSA  
 **Status:** Shipped  
 > Sanitized sample. Proprietary details generalized.
 
