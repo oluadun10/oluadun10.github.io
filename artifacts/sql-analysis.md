@@ -1,7 +1,7 @@
 [sql-analysis.md](https://github.com/user-attachments/files/28626676/sql-analysis.md)
 # SQL: Clinical Data Analysis & Reporting Queries
 
-**Author:** Olu Adun, Product Manager  
+**Author:** Olu Adun, Business Analyst 
 **Context:** Sample queries used for utilization management reporting, KPI tracking, and data validation at Ochsner Health and State Farm.  
 > All queries use anonymized/synthetic schemas. No PHI included.
 
