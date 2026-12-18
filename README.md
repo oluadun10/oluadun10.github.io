@@ -1,6 +1,6 @@
 # oadun.github.io
 
-Senior Business Systems Analyst portfolio — healthcare IT, revenue cycle, fintech and enterprise insurance platforms.
+Senior Business Systems Analyst portfolio - healthcare IT, revenue cycle, fintech and enterprise insurance platforms.
 
 # Hi, I'm Olu Adun 👋
 
