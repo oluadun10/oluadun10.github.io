@@ -1,10 +1,10 @@
-# oluadun10.github.io
+# oadun.github.io
 
-Senior Business Systems Analyst portfolio — healthcare IT, revenue cycle, and enterprise insurance platforms.
+Senior Business Systems Analyst portfolio — healthcare IT, revenue cycle, fintech and enterprise insurance platforms.
 
 # Hi, I'm Olu Adun 👋
 
-**Senior Business Systems Analyst · Healthcare IT & Revenue Cycle · Insurance & Regulated Platforms**
+**Senior Business Systems Analyst · Healthcare IT & Revenue Cycle · Fintech · Insurance & Regulated Platforms**
 *PMI-PBA · CSM · Lean Six Sigma Green Belt · Tableau Desktop Specialist*
 
 ---
@@ -91,10 +91,10 @@ Real deliverables from real work, sanitized.
 
 ## Background
 
-**Senior Business Systems Analyst · Ochsner Health** *(May 2022 – Present)*
+**Senior Business Systems Analyst · Ochsner Health** *(May 2023 – Present)*
 Discovery, elicitation, and requirements across an enterprise clinical and revenue cycle platform spanning eight integrated downstream systems. Owns a 150+ item backlog, maintains end-to-end traceability from business need through UAT and acceptance, and documents field-level data mappings across clearinghouse integrations carrying 1M+ monthly EDI transactions.
 
-**Business Analyst · State Farm** *(Feb 2019 – Apr 2022)*
+**Business Analyst · State Farm** *(Feb 2019 – Apr 2023)*
 Requirements across 5+ concurrent workstreams on the platform powering core policy administration and claims applications for a Fortune 50 insurer, in a SOX-governed environment. Gap analysis findings adopted by two departments reduced operational overhead roughly 15%. Authored the BA documentation standards later adopted department-wide.
 
 **Education:** M.S. Industrial & Systems Engineering, Louisiana State University (Minor: Information Systems & Decision Science) · B.S. Civil Engineering, University of Ibadan
@@ -103,6 +103,6 @@ Requirements across 5+ concurrent workstreams on the platform powering core poli
 
 ## Let's connect
 
-📧 [oluadun10@gmail.com](mailto:oluadun10@gmail.com) · 💼 [LinkedIn](https://linkedin.com/in/oluadun) · 🌐 [Portfolio Site](https://oluadun10.github.io/)
+📧 [oluadun10@gmail.com](mailto:oluadun10@gmail.com) · 💼 [LinkedIn](https://linkedin.com/in/oadun) · 🌐 [Portfolio Site](https://oadun.github.io/)
 
 *Open to full-time Senior Business Analyst and Business Systems Analyst roles across healthcare IT, insurance, government, and regulated financial services — remote preferred.*
